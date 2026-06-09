@@ -6,7 +6,8 @@
 
 | 技能 | 版本 | 说明 |
 |------|------|------|
-| [prd-review](skills/prd-review/) | v2.2 | PRD 文档 8 维度 70+ 项结构化审查 |
+| [prd-slice-review](skills/prd-slice-review/) | v4.0 | PRD 切片审查 — 任意模板格式，功能切片，跨切片验证 |
+| [prd-review](skills/prd-review/) | v2.2 | PRD 文档 8 维度 70+ 项结构化审查（前代） |
 | [design-review](skills/design-review/) | v2.2 | 概要设计/架构设计/技术方案审查 |
 | [ddd-domain-design](skills/ddd-domain-design/) | — | DDD 领域驱动设计闭环工作流 |
 
@@ -14,11 +15,13 @@
 
 ```bash
 # 方法一：复制到用户级技能目录
+cp -r skills/prd-slice-review ~/.qoder/skills/prd-slice-review
 cp -r skills/prd-review ~/.qoder/skills/prd-review
 cp -r skills/design-review ~/.qoder/skills/design-review
 cp -r skills/ddd-domain-design ~/.qoder/skills/ddd-domain-design
 
 # 方法二：使用 npx skills
+npx skills add ./skills/prd-slice-review
 npx skills add ./skills/prd-review
 npx skills add ./skills/design-review
 npx skills add ./skills/ddd-domain-design
